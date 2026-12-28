@@ -61,11 +61,11 @@ jobs:
       uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31
       with:
         toolchain: 1.84
-    - uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457
+    - uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87
       with:
         tool: nextest,taplo-cli
     - name: Install mold
-      uses: rui314/setup-mold@da13e0b42e392e3a45d1215033a2270b849d7d36
+      uses: rui314/setup-mold@994fdadcbca47d3bda98b229de2e82f050bd4bdf
       with:
         make-default: false
     - name: Build
@@ -281,7 +281,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Upload SARIF file
-        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3
+        uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c
         with:
           sarif_file: results.sarif
           category: zizmor
